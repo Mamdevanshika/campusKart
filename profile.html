@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your profile — CampusKart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/CampusKART_LOGO.png" alt="CampusKart">
+        <span class="brand-name">CampusKart</span>
+      </a>
+
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <a class="nav-link" href="index.html">Listings</a>
+        <a class="nav-link" href="sell.html">Sell an item</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-btn" href="profile.html">Profile</a>
+      </div>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <img class="sidebar-logo" src="images/CampusKART_LOGO.png" alt="">
+      <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html">Listings</a>
+      <a href="sell.html">Sell an item</a>
+      <a href="profile.html" class="active">Profile</a>
+    </nav>
+  </aside>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <main>
+    <section class="profile-section">
+      <div class="profile-card">
+        <div class="profile-top">
+          <div class="profile-avatar" id="profile-avatar">
+            <!-- Default icon — an SVG silhouette, replaceable with user photo -->
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="40" r="40" fill="#e6ded1"/>
+              <circle cx="40" cy="30" r="13" fill="#a94f35"/>
+              <ellipse cx="40" cy="62" rx="22" ry="16" fill="#a94f35"/>
+            </svg>
+            <label class="avatar-upload" for="avatar-input" title="Change photo">
+              <span>Change</span>
+              <input type="file" id="avatar-input" accept="image/*" hidden>
+            </label>
+          </div>
+          <div class="profile-identity">
+            <h1 id="profile-name">Student Name</h1>
+            <p id="profile-college">College not set</p>
+            <p id="profile-email">email@college.edu</p>
+          </div>
+        </div>
+
+        <div class="profile-details">
+          <h2>Your details</h2>
+          <form id="profile-form">
+            <label for="pf-name">Full name</label>
+            <input type="text" id="pf-name" name="name" placeholder="Your name">
+
+            <label for="pf-college">College</label>
+            <input type="text" id="pf-college" name="college" placeholder="Your college">
+
+            <label for="pf-phone">Phone number</label>
+            <input type="tel" id="pf-phone" name="phone" placeholder="10-digit number">
+
+            <label for="pf-bio">About you (optional)</label>
+            <textarea id="pf-bio" name="bio" rows="3" placeholder="A short line about yourself"></textarea>
+
+            <button class="btn-primary" type="submit">Save changes</button>
+          </form>
+        </div>
+
+        <div class="profile-listings">
+          <h2>Your listings</h2>
+          <div id="user-listings">
+            <p class="no-listings">You haven't listed anything yet. <a href="sell.html">Sell an item</a></p>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+          <button class="btn-outline" id="logout-btn" type="button">Sign out</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="images/CampusKART_LOGO.png" alt="">
+        <span>CampusKart</span>
+      </div>
+      <span>By Vanshika Mamde &amp; Aryan Patil</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

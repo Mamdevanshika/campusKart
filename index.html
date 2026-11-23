@@ -3,207 +3,259 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Find a new home for your next must-have. Buy and sell pre-loved essentials with students on your campus.">
+  <meta name="description" content="Buy and sell second-hand items with students at your college. Textbooks, electronics, furniture, and more.">
   <meta name="theme-color" content="#a94f35">
-  <title>CampusKart — Campus Marketplace</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <title>CampusKart — Buy and sell things on campus</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="CampusKart home">
-      <img class="brand-logo" src="images/CampusKART_LOGO.png" alt="CampusKart">
-    </a>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/CampusKART_LOGO.png" alt="CampusKart">
+        <span class="brand-name">CampusKart</span>
+      </a>
 
-    <nav class="main-nav" aria-label="Main navigation">
-      <a class="nav-link is-active" href="#marketplace">Marketplace</a>
-    </nav>
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
 
-    <div class="header-actions">
-      <a class="header-login" id="show-login" href="#login-view">Sign in</a>
+      <nav class="main-nav" id="main-nav">
+        <a class="nav-link active" href="index.html">Listings</a>
+        <a class="nav-link" href="sell.html">Sell an item</a>
+      </nav>
+
+      <div class="header-actions" id="header-actions">
+        <a class="header-btn" href="login.html">Sign in</a>
+      </div>
     </div>
   </header>
 
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <img class="sidebar-logo" src="images/CampusKART_LOGO.png" alt="">
+      <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html" class="active">Listings</a>
+      <a href="sell.html">Sell an item</a>
+      <a href="login.html">Sign in</a>
+      <a href="signup.html">Create account</a>
+    </nav>
+  </aside>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
   <main>
-    <div id="marketplace-view">
-      <section class="hero-carousel-wrap" aria-label="CampusKart highlights">
-        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
-          <div class="carousel-indicators">
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-          </div>
-          <div class="carousel-inner">
-            <div class="carousel-item active"><div class="hero hero-slide"><div class="hero-copy"><p class="hero-kicker">CAMPUSKART MARKETPLACE</p><h1 id="hero-title">Buy and sell on campus.</h1><p class="hero-description">Find useful things from students at your college.</p><a class="button button-primary hero-button" href="#marketplace">Browse items <span aria-hidden="true">→</span></a></div><aside class="hero-note"><span class="note-icon" aria-hidden="true">✦</span><p>Good finds, close by.</p><span>Made for your campus community</span></aside><span class="hero-index">01 <span>/ 03</span></span></div></div>
-            <div class="carousel-item"><div class="hero hero-slide hero-slide-second"><div class="hero-copy"><p class="hero-kicker">PASS IT ON</p><h1>Make room for <em>something new.</em></h1><p class="hero-description">Give the things you no longer need a second life with another student.</p><a class="button button-primary hero-button" href="#marketplace">Explore listings <span aria-hidden="true">→</span></a></div><aside class="hero-note"><span class="note-icon" aria-hidden="true">↗</span><p>Less waste, more value.</p><span>Find pre-loved campus essentials</span></aside><span class="hero-index">02 <span>/ 03</span></span></div></div>
-            <div class="carousel-item"><div class="hero hero-slide hero-slide-third"><div class="hero-copy"><p class="hero-kicker">YOUR CAMPUS, YOUR MARKET</p><h1>Useful things. <em>Nearby people.</em></h1><p class="hero-description">Discover affordable essentials listed by people at your college.</p><a class="button button-primary hero-button" href="#marketplace">Find your next find <span aria-hidden="true">→</span></a></div><aside class="hero-note"><span class="note-icon" aria-hidden="true">⌂</span><p>Student to student.</p><span>Keep good things in circulation</span></aside><span class="hero-index">03 <span>/ 03</span></span></div></div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
-          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1>Buy and sell second-hand items on your campus.</h1>
+          <p class="hero-sub">Students list things they no longer need — textbooks, electronics, furniture, everyday stuff. If you're at the same college, you can meet and trade in person. No shipping, no strangers.</p>
+          <a class="btn-primary" href="#listings">Browse listings</a>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="marketplace section-wrap" id="marketplace">
-        <div class="section-heading">
-          <div>
-            <h2 id="marketplace-title">Campus listings</h2>
-            <p>Find your next useful thing.</p>
+    <section class="how-it-works">
+      <div class="section-inner">
+        <h2>How it works</h2>
+        <div class="steps-row">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h3>List your item</h3>
+            <p>Add a photo, set a price, and describe what you're selling.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h3>Someone finds it</h3>
+            <p>Students at your college browse and search the listings.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h3>Meet and trade</h3>
+            <p>Get in touch through CampusKart and meet on campus to exchange.</p>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="market-tools">
-          <div class="category-list" id="category-list" aria-label="Filter by category">
-            <button class="category-chip is-selected" type="button" data-category="All" aria-pressed="true">All items</button>
-            <button class="category-chip" type="button" data-category="Electronics" aria-pressed="false">Electronics</button>
-            <button class="category-chip" type="button" data-category="Textbooks" aria-pressed="false">Textbooks</button>
-            <button class="category-chip" type="button" data-category="Clothing" aria-pressed="false">Clothing</button>
-            <button class="category-chip" type="button" data-category="Furniture" aria-pressed="false">Furniture</button>
-            <button class="category-chip" type="button" data-category="Everyday" aria-pressed="false">Everyday</button>
-          </div>
-
-          <label class="search-box">
-            <span class="visually-hidden">Search listings</span>
-            <input id="search-input" type="search" placeholder="Find something..." autocomplete="off">
-          </label>
+    <section class="listings-section" id="listings">
+      <div class="section-inner">
+        <div class="listings-header">
+          <h2>Campus listings</h2>
+          <p>Items listed by students at your college.</p>
         </div>
 
-        <div class="listings-topline">
-          <p id="results-count" aria-live="polite">Showing 8 items</p>
-          <button class="clear-filter" id="clear-filters" type="button" hidden>Clear filters</button>
+        <div class="filter-bar">
+          <div class="category-filters" id="category-list">
+            <button class="chip selected" type="button" data-category="All">All</button>
+            <button class="chip" type="button" data-category="Electronics">Electronics</button>
+            <button class="chip" type="button" data-category="Textbooks">Textbooks</button>
+            <button class="chip" type="button" data-category="Clothing">Clothing</button>
+            <button class="chip" type="button" data-category="Furniture">Furniture</button>
+            <button class="chip" type="button" data-category="Everyday">Everyday</button>
+          </div>
+          <input class="search-input" id="search-input" type="search" placeholder="Search items..." autocomplete="off">
+        </div>
+
+        <div class="listings-meta">
+          <span id="results-count">Showing 8 items</span>
+          <button class="clear-btn" id="clear-filters" type="button" hidden>Clear filters</button>
         </div>
 
         <div class="product-grid" id="product-grid">
-          <article class="product-card" data-category="Everyday">
-            <div class="product-image"><img src="images/desk-lamp.webp" alt="Minimal desk lamp"></div>
-            <div class="product-details">
-              <div class="product-title-row"><h3 class="product-title">Minimal desk lamp</h3><span class="product-price">₹450</span></div>
-              <p class="product-meta">Everyday · 2 hours ago</p>
-              <p class="product-seller">Listed by Vanshika</p>
+
+          <article class="product-card" data-category="Everyday" data-seller="Vanshika" data-seller-email="vanshika@campus.edu" data-seller-phone="9876543210" data-seller-college="MGM College of Engineering" data-description="A gently used desk lamp in good working condition. Great for late-night study sessions." data-reason="Upgraded to a brighter lamp." data-condition="Good" data-location="Hostel Block A">
+            <div class="card-img"><img src="images/desk-lamp.webp" alt="Minimal desk lamp"></div>
+            <div class="card-info">
+              <h3>Minimal desk lamp</h3>
+              <span class="card-price">₹450</span>
+              <p class="card-meta">Everyday · 2 hours ago</p>
+              <p class="card-seller">Vanshika</p>
             </div>
           </article>
-          <article class="product-card" data-category="Electronics">
-            <div class="product-image"><img src="images/wireless-headphones.webp" alt="Wireless headphones"></div>
-            <div class="product-details">
-              <div class="product-title-row"><h3 class="product-title">Wireless headphones</h3><span class="product-price">₹1,800</span></div>
-              <p class="product-meta">Electronics · 5 hours ago</p>
-              <p class="product-seller">Listed by Dhanashree</p>
+
+          <article class="product-card" data-category="Electronics" data-seller="Dhanashree" data-seller-email="dhanashree@campus.edu" data-seller-phone="9876543211" data-seller-college="MGM College of Engineering" data-description="Wireless headphones in good condition, with clear sound and comfortable ear cushions." data-reason="Switching to a noise-cancelling pair." data-condition="Good" data-location="Library Wing">
+            <div class="card-img"><img src="images/wireless-headphones.webp" alt="Wireless headphones"></div>
+            <div class="card-info">
+              <h3>Wireless headphones</h3>
+              <span class="card-price">₹1,800</span>
+              <p class="card-meta">Electronics · 5 hours ago</p>
+              <p class="card-seller">Dhanashree</p>
             </div>
           </article>
-          <article class="product-card" data-category="Textbooks">
-            <div class="product-image"><img src="images/the-design-of-everyday-things.webp" alt="The Design of Everyday Things book"></div>
-            <div class="product-details">
-              <div class="product-title-row"><h3 class="product-title">Design of Everyday Things</h3><span class="product-price">₹320</span></div>
-              <p class="product-meta">Textbooks · Yesterday</p>
-              <p class="product-seller">Listed by Pratiksha</p>
+
+          <article class="product-card" data-category="Textbooks" data-seller="Pratiksha" data-seller-email="pratiksha@campus.edu" data-seller-phone="9876543212" data-seller-college="MGM College of Engineering" data-description="A pre-loved copy of this design classic. Pages are intact and ready for another reader." data-reason="Finished reading and making room on the shelf." data-condition="Like new" data-location="Department of CS">
+            <div class="card-img"><img src="images/the-design-of-everyday-things.webp" alt="The Design of Everyday Things book"></div>
+            <div class="card-info">
+              <h3>Design of Everyday Things</h3>
+              <span class="card-price">₹320</span>
+              <p class="card-meta">Textbooks · Yesterday</p>
+              <p class="card-seller">Pratiksha</p>
             </div>
           </article>
-          <article class="product-card" data-category="Clothing">
-            <div class="product-image"><img src="images/Canvas-Sneakers.webp" alt="Everyday canvas sneakers"></div>
-            <div class="product-details">
-              <div class="product-title-row"><h3 class="product-title">Everyday Canvas neakers</h3><span class="product-price">₹700</span></div>
-              <p class="product-meta">Clothing · Yesterday</p>
-              <p class="product-seller">Listed by Sai</p>
+
+          <article class="product-card" data-category="Clothing" data-seller="Sai" data-seller-email="sai@campus.edu" data-seller-phone="9876543213" data-seller-college="MGM College of Engineering" data-description="Casual canvas sneakers in good condition. Ask Sai to confirm the size." data-reason="Bought the wrong size." data-condition="Good" data-location="Hostel Block B">
+            <div class="card-img"><img src="images/Canvas-Sneakers.webp" alt="Canvas sneakers"></div>
+            <div class="card-info">
+              <h3>Canvas sneakers</h3>
+              <span class="card-price">₹700</span>
+              <p class="card-meta">Clothing · Yesterday</p>
+              <p class="card-seller">Sai</p>
             </div>
           </article>
-          <article class="product-card" data-category="Furniture">
-            <div class="product-image"><img src="images/Study-Table.webp" alt="Study table"></div>
-            <div class="product-details">
-              <div class="product-title-row"><h3 class="product-title">Study Table</h3><span class="product-price">₹1,200</span></div>
-              <p class="product-meta">Furniture · 2 days ago</p>
-              <p class="product-seller">Listed by Akshata</p>
+
+          <article class="product-card" data-category="Furniture" data-seller="Akshata" data-seller-email="akshata@campus.edu" data-seller-phone="9876543214" data-seller-college="MGM College of Engineering" data-description="A sturdy study table with a clean top and room for books and a laptop." data-reason="Moving to a smaller room." data-condition="Good" data-location="Off-campus Housing">
+            <div class="card-img"><img src="images/Study-Table.webp" alt="Study table"></div>
+            <div class="card-info">
+              <h3>Study table</h3>
+              <span class="card-price">₹1,200</span>
+              <p class="card-meta">Furniture · 2 days ago</p>
+              <p class="card-seller">Akshata</p>
             </div>
           </article>
-          <article class="product-card" data-category="Electronics">
-            <div class="product-image"><img src="images/Screenshot 2026-11-06 230206.png" alt="Nikon Digital Camera"></div>
-            <div class="product-details">
-              <div class="product-title-row"><h3 class="product-title">Nikon Digital Camera  </h3><span class="product-price">₹50,400</span></div>
-              <p class="product-meta">Electronics · 2 days ago</p>
-              <p class="product-seller">Listed by Akshay</p>
+
+          <article class="product-card" data-category="Electronics" data-seller="Akshay" data-seller-email="akshay@campus.edu" data-seller-phone="9876543215" data-seller-college="MGM College of Engineering" data-description="A Nikon digital camera. Ask Akshay about its condition and accessories included." data-reason="Selling after upgrading the camera." data-condition="Used" data-location="Campus Main Gate">
+            <div class="card-img"><img src="images/Screenshot 2026-11-06 230206.png" alt="Nikon Digital Camera"></div>
+            <div class="card-info">
+              <h3>Nikon digital camera</h3>
+              <span class="card-price">₹50,400</span>
+              <p class="card-meta">Electronics · 2 days ago</p>
+              <p class="card-seller">Akshay</p>
             </div>
           </article>
-          <article class="product-card" data-category="Everyday">
-            <div class="product-image"><img src="images/ceramic-pot.webp" alt="Ceramic plant pot"></div>
-            <div class="product-details">
-              <div class="product-title-row"><h3 class="product-title">Ceramic Plant Pot</h3><span class="product-price">₹250</span></div>
-              <p class="product-meta">Everyday · 3 days ago</p>
-              <p class="product-seller">Listed by Swara</p>
+
+          <article class="product-card" data-category="Everyday" data-seller="Swara" data-seller-email="swara@campus.edu" data-seller-phone="9876543216" data-seller-college="MGM College of Engineering" data-description="A ceramic plant pot that would look lovely on a desk or windowsill." data-reason="Changing up the room decor." data-condition="Good" data-location="Hostel Block C">
+            <div class="card-img"><img src="images/ceramic-pot.webp" alt="Ceramic plant pot"></div>
+            <div class="card-info">
+              <h3>Ceramic plant pot</h3>
+              <span class="card-price">₹250</span>
+              <p class="card-meta">Everyday · 3 days ago</p>
+              <p class="card-seller">Swara</p>
             </div>
           </article>
-          <article class="product-card" data-category="Clothing">
-            <div class="product-image"><img src="images/Backpack.webp" alt="College backpack"></div>
-            <div class="product-details">
-              <div class="product-title-row"><h3 class="product-title">College Backpack</h3><span class="product-price">₹650</span></div>
-              <p class="product-meta">Clothing · 3 days ago</p>
-              <p class="product-seller">Listed by Varsha</p>
+
+          <article class="product-card" data-category="Clothing" data-seller="Varsha" data-seller-email="varsha@campus.edu" data-seller-phone="9876543217" data-seller-college="MGM College of Engineering" data-description="A campus-ready backpack with room for books and everyday essentials." data-reason="Got a larger bag for the new semester." data-condition="Good" data-location="Canteen Area">
+            <div class="card-img"><img src="images/Backpack.webp" alt="College backpack"></div>
+            <div class="card-info">
+              <h3>College backpack</h3>
+              <span class="card-price">₹650</span>
+              <p class="card-meta">Clothing · 3 days ago</p>
+              <p class="card-seller">Varsha</p>
             </div>
           </article>
+
         </div>
 
         <div class="empty-state" id="empty-state" hidden>
-          <h3>Nothing found.</h3>
-          <p>Try another search or category.</p>
+          <h3>No items found.</h3>
+          <p>Try a different search or category.</p>
         </div>
-      </section>
+      </div>
+    </section>
+
+    <!-- Product detail overlay -->
+    <div class="modal-overlay" id="product-modal" hidden>
+      <div class="modal-box">
+        <button class="modal-close" id="modal-close" type="button">&times;</button>
+        <div class="modal-grid">
+          <img class="modal-img" id="modal-img" src="" alt="">
+          <div class="modal-details">
+            <h2 id="modal-title"></h2>
+            <p class="modal-price" id="modal-price"></p>
+            <p class="modal-desc" id="modal-desc"></p>
+            <div class="modal-reason">
+              <h4>Why it's being sold</h4>
+              <p id="modal-reason-text"></p>
+            </div>
+            <div class="modal-tags">
+              <span id="modal-category"></span>
+              <span id="modal-condition"></span>
+              <span id="modal-location"></span>
+            </div>
+            <div class="modal-seller-info">
+              <p>Listed by <strong id="modal-seller-name"></strong></p>
+              <a class="btn-secondary" id="modal-contact-btn" href="#">Contact seller</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <section class="auth-main" id="login-view" aria-labelledby="login-title" hidden>
-      <div class="login-card">
-        <span class="auth-kicker">Marketplace for students, by students</span>
-        <h1 id="login-title">Student Login</h1>
-        <p class="auth-subtitle">Sign in</p>
-
-        <form name="loginForm">
-          <label class="auth-field" for="email">Email:</label>
-          <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required>
-
-          <label class="auth-field" for="password">Password:</label>
-          <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
-
-          <p class="form-error" id="login-error" role="alert" hidden></p>
-          <button class="button button-primary login-submit" type="submit">Sign in</button>
-        </form>
-
-        <a class="auth-back-link" id="show-marketplace" href="#marketplace">Back to marketplace</a>
+    <!-- Feedback section -->
+    <section class="feedback-section">
+      <div class="section-inner">
+        <h2>What students say</h2>
+        <p class="feedback-intro">Actual messages from students who've used CampusKart.</p>
+        <div class="feedback-grid">
+          <div class="feedback-card">
+            <p class="feedback-text">"Sold my old textbooks in two days. The buyer was from my department so we just met after class."</p>
+            <p class="feedback-author">— Pratiksha, 3rd year CS</p>
+          </div>
+          <div class="feedback-card">
+            <p class="feedback-text">"Bought a study table for half the price. It was in great condition. Way better than ordering online and waiting."</p>
+            <p class="feedback-author">— Rohit, 2nd year Mech</p>
+          </div>
+          <div class="feedback-card">
+            <p class="feedback-text">"I listed a lamp I didn't need anymore. Someone messaged me the same evening and picked it up from my hostel."</p>
+            <p class="feedback-author">— Vanshika, 3rd year IT</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
-  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalTitle" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content product-modal-content">
-        <div class="modal-header">
-          <div>
-            <p class="modal-eyebrow">CAMPUSKART LISTING</p>
-            <h2 class="modal-title" id="productModalTitle">Product details</h2>
-          </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body product-modal-body">
-          <img class="modal-product-image" id="modalProductImage" alt="">
-          <div class="modal-product-info">
-            <p class="modal-price" id="modalPrice"></p>
-            <p class="modal-description" id="modalDescription"></p>
-            <div class="seller-reason-block">
-              <h3>Why it’s being sold</h3>
-              <p id="modalSellerReason"></p>
-            </div>
-            <div class="modal-meta">
-              <span id="modalCategory"></span>
-              <span id="modalSeller"></span>
-            </div>
-          </div>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="button button-primary" data-bs-dismiss="modal">Close</button>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <footer class="site-footer">
-    <span class="footer-brand-logo"><img src="images/CampusKART_LOGO.png" alt=""></span>
-    <span>By Vanshika Mamde &amp; Aryan Patil</span>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="images/CampusKART_LOGO.png" alt="">
+        <span>CampusKart</span>
+      </div>
+      <span>By Vanshika Mamde &amp; Aryan Patil</span>
+    </div>
   </footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous" defer></script>
-  <script src="script.js" defer></script>
+
+  <script src="script.js"></script>
 </body>
 </html>

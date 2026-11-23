@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell an item — CampusKart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/CampusKART_LOGO.png" alt="CampusKart">
+        <span class="brand-name">CampusKart</span>
+      </a>
+
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <a class="nav-link" href="index.html">Listings</a>
+        <a class="nav-link active" href="sell.html">Sell an item</a>
+      </nav>
+      <div class="header-actions" id="header-actions">
+        <a class="header-btn" href="login.html">Sign in</a>
+      </div>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <img class="sidebar-logo" src="images/CampusKART_LOGO.png" alt="">
+      <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html">Listings</a>
+      <a href="sell.html" class="active">Sell an item</a>
+      <a href="login.html">Sign in</a>
+      <a href="signup.html">Create account</a>
+    </nav>
+  </aside>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <main>
+    <section class="sell-section">
+      <div class="sell-layout">
+
+        <aside class="sell-sidebar">
+          <h2>Post a new item</h2>
+          <p>Fill out the details so other students can find and buy your item. Be honest about the condition — it builds trust.</p>
+          <ul class="sell-tips">
+            <li>Use a clear, well-lit photo</li>
+            <li>Set a fair price — check what similar items sell for</li>
+            <li>Mention the pickup location</li>
+            <li>Respond to buyers quickly</li>
+          </ul>
+        </aside>
+
+        <form class="sell-form" id="sell-form" novalidate>
+
+          <div class="form-group">
+            <label for="sell-images">Product images</label>
+            <div class="image-upload-area" id="image-upload-area">
+              <input type="file" id="sell-images" name="images" accept="image/*" multiple hidden>
+              <label for="sell-images" class="upload-trigger">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                <span>Click to upload photos</span>
+                <small>JPG, PNG, or WebP — up to 5 images</small>
+              </label>
+              <div class="image-preview-row" id="image-preview-row"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="sell-name">Item name</label>
+            <input type="text" id="sell-name" name="name" placeholder="e.g. Wireless headphones" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="sell-category">Category</label>
+              <select id="sell-category" name="category" required>
+                <option value="" disabled selected>Select a category</option>
+                <option>Electronics</option>
+                <option>Textbooks</option>
+                <option>Clothing</option>
+                <option>Furniture</option>
+                <option>Everyday</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="sell-condition">Condition</label>
+              <select id="sell-condition" name="condition" required>
+                <option value="" disabled selected>Select condition</option>
+                <option>New</option>
+                <option>Like new</option>
+                <option>Good</option>
+                <option>Used</option>
+                <option>For parts</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="sell-price">Price (₹)</label>
+            <input type="number" id="sell-price" name="price" placeholder="e.g. 500" min="0" required>
+          </div>
+
+          <div class="form-group">
+            <label for="sell-description">Description</label>
+            <textarea id="sell-description" name="description" rows="4" placeholder="Describe your item — what it is, how long you've used it, any scratches or issues." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="sell-location">Pickup location</label>
+            <input type="text" id="sell-location" name="location" placeholder="e.g. Hostel Block A, campus canteen" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="sell-contact-email">Your email</label>
+              <input type="email" id="sell-contact-email" name="contactEmail" placeholder="you@college.edu" required>
+            </div>
+            <div class="form-group">
+              <label for="sell-contact-phone">Your phone</label>
+              <input type="tel" id="sell-contact-phone" name="contactPhone" placeholder="10-digit number">
+            </div>
+          </div>
+
+          <p class="form-error" id="sell-error" role="alert" hidden></p>
+
+          <button class="btn-primary" type="submit">Post item</button>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="images/CampusKART_LOGO.png" alt="">
+        <span>CampusKart</span>
+      </div>
+      <span>By Vanshika Mamde &amp; Aryan Patil</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

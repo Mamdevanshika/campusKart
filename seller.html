@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seller — CampusKart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/CampusKART_LOGO.png" alt="CampusKart">
+        <span class="brand-name">CampusKart</span>
+      </a>
+      <nav class="main-nav">
+        <a class="nav-link" href="index.html">Listings</a>
+        <a class="nav-link" href="sell.html">Sell an item</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-btn" href="login.html">Sign in</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="seller-section">
+      <div class="seller-card">
+        <div class="seller-top">
+          <div class="seller-avatar">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="40" r="40" fill="#e6ded1"/>
+              <circle cx="40" cy="30" r="13" fill="#a94f35"/>
+              <ellipse cx="40" cy="62" rx="22" ry="16" fill="#a94f35"/>
+            </svg>
+          </div>
+          <div class="seller-identity">
+            <h1 id="seller-name">Seller name</h1>
+            <p id="seller-college">College</p>
+          </div>
+        </div>
+
+        <div class="seller-contact-info">
+          <h2>Contact this seller</h2>
+          <div class="contact-row">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a id="seller-email" href="mailto:"></a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Phone</span>
+              <a id="seller-phone" href="tel:"></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="seller-listing-context">
+          <h2>About this listing</h2>
+          <div class="context-card">
+            <img class="context-img" id="context-img" src="" alt="">
+            <div class="context-info">
+              <h3 id="context-title"></h3>
+              <p class="context-price" id="context-price"></p>
+              <p class="context-desc" id="context-desc"></p>
+              <div class="context-tags">
+                <span id="context-condition"></span>
+                <span id="context-location"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="btn-outline" href="index.html">Back to listings</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img class="footer-logo" src="images/CampusKART_LOGO.png" alt="">
+        <span>CampusKart</span>
+      </div>
+      <span>By Vanshika Mamde &amp; Aryan Patil</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
