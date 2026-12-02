@@ -1,11 +1,5 @@
 "use strict";
 
-// ============================================================
-// CampusKart — script.js
-// No frameworks, no libraries. Plain, readable JavaScript.
-// ============================================================
-
-// ---------- Sidebar ----------
 (function initSidebar() {
   const toggle = document.getElementById("sidebar-toggle");
   const sidebar = document.getElementById("sidebar");
@@ -153,7 +147,6 @@
 })();
 
 
-// ---------- Seller page: populate from URL params ----------
 (function initSellerPage() {
   if (!document.querySelector(".seller-section")) return;
 
@@ -192,7 +185,6 @@
 })();
 
 
-// ---------- Auth forms: signup ----------
 (function initSignup() {
   var form = document.getElementById("signup-form");
   if (!form) return;
@@ -205,20 +197,16 @@
 
     var name = form.elements.name.value.trim();
     var email = form.elements.email.value.trim();
-    var college = form.elements.college.value.trim();
     var phone = form.elements.phone.value.trim();
     var password = form.elements.password.value;
-    var confirm = form.elements.confirm.value;
 
     if (!name) return showError(errorEl, "Please enter your name.");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showError(errorEl, "Please enter a valid email.");
-    if (!college) return showError(errorEl, "Please enter your college name.");
     if (!/^\d{10}$/.test(phone)) return showError(errorEl, "Phone number must be 10 digits.");
     if (password.length < 6) return showError(errorEl, "Password must be at least 6 characters.");
-    if (password !== confirm) return showError(errorEl, "Passwords do not match.");
 
     // Save to localStorage (demo only — not real auth)
-    var user = { name: name, email: email, college: college, phone: phone };
+    var user = { name: name, email: email, college: "", phone: phone };
     localStorage.setItem("ck_user", JSON.stringify(user));
     localStorage.setItem("ck_loggedin", "true");
     window.location.href = "profile.html";
